@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stoprite Super Store | Aboru, Iyana Ipaja, Lagos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="announce"><div class="wrap">
+  <span><b>Store update:</b> Online ordering preview. Sample announcement text, edit before launch.</span>
+  <span class="hide-s">50 Victor Fagbemi Road, Aboru, Iyana Ipaja, Lagos</span>
+  <a href="tel:+2349069442832">Call +234 906 944 2832</a>
+</div></div>
+
+<header id="hdr"><div class="wrap nav">
+  <a href="#top" class="logo" aria-label="Stoprite Super Store home">
+    <i><svg viewBox="0 0 24 24" fill="none" stroke="#06201a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11H6.2z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg></i>
+    <span>Stoprite<small>Super Store</small></span>
+  </a>
+  <nav class="links" id="links" aria-label="Main">
+    <a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#about">About</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-r">
+    <button class="cart-btn" id="openCart" aria-label="Open cart">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 12.4a2 2 0 002 1.6h8.2a2 2 0 002-1.5L21 8H6"/></svg>
+      <span class="lbl">Cart</span><span class="badge" id="badge">0</span>
+    </button>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</div></header>
+
+<main id="top">
+<section class="hero" id="hero">
+  <div class="art"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div></div>
+  <div class="hero-in">
+    <div class="rv in">
+      <span class="eyebrow" style="color:var(--lime)">Aboru &middot; Iyana Ipaja &middot; Lagos</span>
+      <h1>Your neighbourhood <em>supermarket,</em> now one tap away.</h1>
+    </div>
+    <div class="hero-bot">
+      <div class="rv in">
+        <p class="lead">Build your shopping list from the Stoprite Super Store catalogue and send it to the store on WhatsApp. Fresh, familiar and close to home.</p>
+        <div class="cta">
+          <a class="btn btn-lime" href="#shop">Shop now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost" href="#contact">Get directions</a>
+        </div>
+        <div class="stamp">
+          <div><strong>Shop local</strong>Aboru and nearby neighbourhoods</div>
+          <div><strong>Order by WhatsApp</strong>Send your list straight to the store</div>
+        </div>
+      </div>
+      <aside class="glass quick rv in">
+        <h3>What are you looking for?</h3>
+        <p>Search the catalogue and jump straight to the shelf.</p>
+        <form class="qs" id="heroSearch" role="search">
+          <input id="heroQ" type="search" placeholder="Rice, oil, soap, juice..." aria-label="Search products">
+          <button aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+        </form>
+        <div class="facts">
+          <div><b>Address</b> 50 Victor Fagbemi Road, Aboru, Iyana Ipaja</div>
+          <div><b>Phone</b> +234 906 944 2832</div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="categories"><div class="wrap">
+  <div class="head rv"><div><span class="eyebrow">Aisles</span><h2>Shop by category</h2></div><p>Everyday essentials, organised the way you walk the aisles. Tap a category to filter the shelf.</p></div>
+  <div class="cats rv" id="cats"></div>
+</div></section>
+
+<section class="feat shop-bg" id="featured"><div class="wrap">
+  <div class="head rv"><div><span class="eyebrow">Featured</span><h2>Everyday picks</h2></div><p>A sample selection of household staples. Final range, sizes and prices are confirmed by the store.</p></div>
+  <div class="grid" id="featGrid"></div>
+</div></section>
+
+<section class="promo" id="deals"><div class="wrap promo-in">
+  <div class="rv">
+    <span class="eyebrow" style="color:var(--lime)">Weekly deals</span>
+    <h2>Offers will appear here.</h2>
+    <p>This banner is built to be edited weekly. The three offers shown are sample placeholders, not real promotions. Replace them in the DEALS list at the top of the script.</p>
+    <a class="btn btn-lime" href="#shop" style="margin-top:1.6rem">Browse the shelf <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+  <div class="deals rv" id="deals-list"></div>
+</div></section>
+
+<section id="shop"><div class="wrap">
+  <div class="head rv"><div><span class="eyebrow">The shelf</span><h2>Browse the full catalogue</h2></div><p>Search, filter and build your list. Add items, adjust quantities and send it to the store.</p></div>
+  <div class="tools">
+    <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search products" aria-label="Search products"></label>
+    <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+  </div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <div class="grid" id="grid"></div>
+  <div class="note"><b>Demo catalogue.</b> Product names are generic examples. Prices, pack sizes and stock are not shown until the store confirms them, and your WhatsApp enquiry asks the team to confirm both.</div>
+</div></section>
+
+<section class="shop-bg" id="about"><div class="wrap">
+  <div class="head rv"><div><span class="eyebrow">Why Stoprite</span><h2>Shopping that stays close to home</h2></div></div>
+  <div class="why">
+    <div class="rv"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="3"/></svg></b><h3>Convenience</h3><p>Plan your list at home, send it in one tap and let the store team take it from there.</p></div>
+    <div class="rv"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11H6.2z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg></b><h3>Everyday essentials</h3><p>Groceries, drinks, snacks, personal care and household items, all under one roof.</p></div>
+    <div class="rv"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></b><h3>Local accessibility</h3><p>Right on Victor Fagbemi Road in Aboru, easy to reach for Iyana Ipaja and nearby neighbourhoods.</p></div>
+  </div>
+</div></section>
+
+<section class="store" id="contact"><div class="wrap store-g">
+  <div class="rv">
+    <span class="eyebrow" style="color:var(--lime)">Visit the store</span>
+    <h2>Find us in Aboru</h2>
+    <div class="row"><small>Address</small><span>50 Victor Fagbemi Road, Aboru, Iyana Ipaja, Lagos, Nigeria</span></div>
+    <div class="row"><small>Phone</small><a href="tel:+2349069442832">+234 906 944 2832</a></div>
+    <div class="row"><small>WhatsApp</small><a href="https://wa.me/2349069442832" target="_blank" rel="noopener">Chat with the store</a></div>
+    <div class="row"><small>Hours</small><span class="ph-note">Opening hours to be confirmed by the store (placeholder).</span></div>
+    <a class="btn btn-lime" id="dirs" style="margin-top:1.6rem" target="_blank" rel="noopener" href="#">Open in Google Maps <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+  <div class="glass mapcard rv">
+    <svg class="g" viewBox="0 0 400 340" fill="none" stroke="#fff" stroke-width="1" preserveAspectRatio="xMidYMid slice"><path d="M0 90h400M0 170h400M0 250h400M80 0v340M190 0v340M300 0v340"/><path d="M0 300L400 40" stroke-width="2"/></svg>
+    <div class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
+    <div><h3 style="font-size:1.6rem;margin-bottom:.4rem">Stoprite Super Store</h3><p style="margin:0;color:#c3d8c9">Victor Fagbemi Road, Aboru<br>Iyana Ipaja, Lagos</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="fg">
+    <div><div class="logo" style="margin-bottom:1rem"><i><svg viewBox="0 0 24 24" fill="none" stroke="#06201a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11H6.2z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg></i><span>Stoprite</span></div><p>Neighbourhood supermarket in Aboru, Iyana Ipaja, Lagos.</p></div>
+    <div><h4>Explore</h4><a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#deals">Weekly deals</a><a href="#about">About</a></div>
+    <div><h4>Contact</h4><a href="tel:+2349069442832">+234 906 944 2832</a><a href="https://wa.me/2349069442832" target="_blank" rel="noopener">WhatsApp</a><p>50 Victor Fagbemi Road, Aboru, Iyana Ipaja</p></div>
+    <div><h4>Social</h4><p>Verified social accounts will be linked here once confirmed by the store.</p></div>
+  </div>
+  <div class="fb"><span>&copy; Stoprite Super Store. Demo storefront.</span><span>Not affiliated with Shoprite or Justrite.</span></div>
+</div></footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping cart" aria-hidden="true">
+  <div class="dh"><h3>Your list</h3><button class="x" id="closeCart" aria-label="Close cart">&#10005;</button></div>
+  <div class="items" id="items"></div>
+  <div class="df">
+    <input id="cName" placeholder="Your name (optional)" autocomplete="name">
+    <textarea id="cNote" rows="2" placeholder="Note for the store (optional)"></textarea>
+    <div class="tot"><span>Items</span><span id="tot">0</span></div>
+    <button class="btn btn-lime wa" id="send" disabled>Send list on WhatsApp</button>
+    <button class="clear" id="clear">Clear list</button>
+  </div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
