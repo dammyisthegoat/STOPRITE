@@ -136,19 +136,26 @@ $('#send').onclick = ()=>{
   const name = $('#cName').value.trim(), note = $('#cNote').value.trim();
   const priced = ids.every(id=>byId(id).price!=null);
   let total = 0;
-  const lines = ids.map((id,i)=>{
+  const lines = ids.map(id=>{
     const p=byId(id), q=cart[id];
     if(p.price!=null) total += p.price*q;
-    return `${i+1}. ${p.name} x ${q}` + (p.price!=null ? ` (${naira(p.price*q)})` : '');
+    return `${p.name} -- ${q}` + (p.price!=null ? ` (${naira(p.price*q)})` : '');
   });
   const msg = [
-    `Hello ${STORE.name}, I would like to enquire about these items:`, '',
-    ...lines, '',
-    `Total items: ${count()}`,
-    priced ? `Estimated total: ${naira(total)}` : 'Please confirm availability and prices.',
-    name ? `Name: ${name}` : '', note ? `Note: ${note}` : '',
-    '', 'Sent from the Stoprite online store demo.'
-  ].filter((l,i,a)=>!(l===''&&a[i-1]==='')).join('\n');
+    `Hello ${STORE.name},`,
+    'I would like to enquire about these items:',
+    '',
+    '*My list*',
+    ...lines,
+    '',
+    `*Total items:* ${count()}`,
+    priced ? `*Estimated total:* ${naira(total)}` : 'Please confirm availability and prices.',
+    ...(name || note ? [''] : []),
+    ...(name ? [`*Name:* ${name}`] : []),
+    ...(note ? [`*Note:* ${note}`] : []),
+    '',
+    '_Sent from the Stoprite website_'
+  ].join('\n');
   window.open(`https://wa.me/${STORE.whatsapp}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
 };
 
